@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* ===== IMAGEN DE FONDO ===== */
+    background-image: url("POKEMO.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.container{
+    width: 90%;
+    max-width: 500px;
+    background: rgba(255,255,255,0.90);
+    backdrop-filter: blur(8px);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,.35);
+}
+
+h1{
+    color: #222;
+    margin-bottom: 20px;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #4facfe;
+    border-radius: 8px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus{
+    border-color: #0077ff;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #0077ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    background: #005ecb;
+    transform: scale(1.03);
+}
+
+#resultado{
+    margin-top: 25px;
+}
+
+.card{
+    background: #f8f8f8;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0,0,0,.15);
+}
+
+.card h2{
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.card img{
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+}
+
+.card p{
+    text-align: left;
+    margin: 10px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+.card strong{
+    color: #000;
+}
+
+.card h3{
+    color: red;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width:768px){
+
+    body{
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+    }
+
+    .container{
+        width: 95%;
+        padding: 20px;
+    }
+
+    h1{
+        font-size: 26px;
+    }
+
+    input{
+        font-size: 15px;
+    }
+
+    button{
+        font-size: 15px;
+    }
+
+    .card img{
+        width: 150px;
+        height: 150px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .container{
+        width: 95%;
+        padding: 18px;
+    }
+
+    h1{
+        font-size: 22px;
+    }
+
+    .card p{
+        font-size: 15px;
+    }
+
+    .card img{
+        width: 130px;
+        height: 130px;
+    }
+
+}
